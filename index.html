@@ -1,8 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; worker-src &#39;self&#39;; manifest-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;; require-trusted-types-for &#39;script&#39;; trusted-types mm">
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#090b10">
@@ -10,12 +8,10 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-192.png">
   <title>Money manage</title>
-  <script type="module" crossorigin src="./assets/main-Bo8Np5NK.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/db-DpNnxLgB.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-B90tZ8HL.css">
 </head>
 <body>
   <main id="app"></main>
   <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/main.ts"></script>
 </body>
 </html>

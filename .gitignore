@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+.tmp/
+.cache/
+# personal data: never commit
+*.jsonl
+*.csv
+*.mmbk
+*.mmbk.txt
+*.xlsx
+*.pdf
+*.eml
+*.local
+*.local.*
+.env*
+packs/
+backups/
+phone-upload/
