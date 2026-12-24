@@ -75,7 +75,7 @@ function main() {
     }
     let who = '';
     try { who = git(['log', '--all', '--format=%an <%ae>%n%cn <%ce>%n%B']); } catch { /* empty repo */ }
-    const personal = scanText(who.replace(/[\w.+-]+@users\.noreply\.github\.com/g, ''), deny);
+    const personal = scanText(who.replace(/(?:[\w.+-]+@users\.noreply\.|\bnoreply@)github\.com/g, ''), deny);
     if (personal.length) problems.push(`commit metadata: ${personal.join(', ')} (use a GitHub noreply address)`);
   }
 
